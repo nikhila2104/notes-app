@@ -1,19 +1,29 @@
-import { useState } from 'react'
+
 
 import './App.css'
-
+import Employee from './components/Employee'
 function App() {
   
+  
   return (
-    
+    <div>
+    <Employee name ="sainath konda" 
+    label=" sainath button" 
+    />
+
      
+    <Employee name ="Nikhila potla" 
+    label=" nikhila button" 
+     /></div>
       
       
-      <p >
-        heloooo
-      </p>
    
-  )
+
+      
+      
+      
+   
+  );
 }
 
-export default App
+export default App;
